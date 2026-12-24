@@ -1,8 +1,5 @@
 # Assignment 4 – Robustness, Generalization, and Dataset Drift Audit of COMPAS Models
 Name: Rafay Raza
-
-GWID: G40856805
-
 ## Purpose of the Analysis
 The purpose of this analysis is to evaluate the reliability of machine learning models trained on the COMPAS two-year recidivism dataset beyond standard accuracy metrics. The audit focuses on three key areas: generalization, distribution drift, and robustness.
 
@@ -27,7 +24,7 @@ The following Python libraries were used in this assignment:
 To reproduce the results:
 1. Install the required Python libraries:
 2. pip install pandas numpy matplotlib scikit-learn statsmodels scipy lime shap dice-ml solas-ai
-3. Open the Jupyter Notebook file: `RafayRaza_G40856805_Assignment4.ipynb`
+3. Open the Jupyter Notebook file: `RafayRaza_Assignment4.ipynb`
 4. Run all cells in the notebook from top to bottom. The notebook will:
    * Load and clean the COMPAS dataset
    * Perform exploratory analysis and reproduce baseline COMPAS findings
